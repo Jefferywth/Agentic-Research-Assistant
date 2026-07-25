@@ -1,0 +1,38 @@
+[
+  {
+    "query": "What are common limitations of LLM agents?",
+    "relevant_paper_ids": ["arxiv:1234.56789", "arxiv:2345.67890"],
+    "expected_keywords": ["planning", "tool use", "memory", "hallucination"],
+    "answerable": true
+  },
+  {
+    "query": "How do language models perform on mathematical reasoning tasks?",
+    "relevant_paper_ids": ["arxiv:3456.78901", "arxiv:4567.89012"],
+    "expected_keywords": ["chain-of-thought", "reasoning", "math", "benchmark"],
+    "answerable": true
+  },
+  {
+    "query": "What are the latest techniques for fine-tuning large language models?",
+    "relevant_paper_ids": ["arxiv:5678.90123", "arxiv:6789.01234"],
+    "expected_keywords": ["fine-tuning", "LoRA", "adaptation", "parameter-efficient"],
+    "answerable": true
+  },
+  {
+    "query": "What datasets are commonly used for evaluating LLM alignment?",
+    "relevant_paper_ids": ["arxiv:7890.12345", "arxiv:8901.23456"],
+    "expected_keywords": ["alignment", "RLHF", "safety", "evaluation"],
+    "answerable": true
+  },
+  {
+    "query": "How does retrieval-augmented generation work in practice?",
+    "relevant_paper_ids": ["arxiv:9012.34567", "arxiv:0123.45678"],
+    "expected_keywords": ["retrieval", "augmented", "knowledge", "grounding"],
+    "answerable": true
+  },
+  {
+    "query": "Are there approaches for multi-modal reasoning with vision-language models?",
+    "relevant_paper_ids": [],
+    "expected_keywords": ["vision", "language", "multi-modal"],
+    "answerable": false
+  }
+]

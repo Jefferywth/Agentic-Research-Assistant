@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environment
+.env
+*.db
+
+# Data
+data/papers/*
+data/index/*
+!data/papers/.gitkeep
+!data/index/.gitkeep
+!data/sample_queries.json
+!data/sample_eval_set.json
+
+# Claude Code local config
+.claude/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Docker
+docker-data/
+
+# Coverage
+htmlcov/
+.coverage
+.coverage.*
+coverage.xml
+
+# Generated outputs
+report.txt
+idea.txt
+
+# Jupyter
+.ipynb_checkpoints/
